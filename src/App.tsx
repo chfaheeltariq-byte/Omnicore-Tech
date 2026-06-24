@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { AnimatePresence } from 'framer-motion'
 import { Route, Routes, useLocation } from 'react-router-dom'
 import { Footer } from './components/Footer'
+import { Chatbot } from './components/Chatbot'
 import { Loader } from './components/Loader'
 import { Navbar } from './components/Navbar'
 import { PageTransition } from './components/PageTransition'
@@ -101,6 +102,7 @@ function App() {
             </Routes>
           </AnimatePresence>
           {!isMenuPage ? <Footer /> : null}
+          {!isMenuPage ? <Chatbot /> : null}
         </div>
       ) : null}
     </>
